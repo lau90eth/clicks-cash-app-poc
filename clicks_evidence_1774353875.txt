@@ -1,0 +1,23 @@
+TIMESTAMP: 2026-03-24 12:04:35 UTC
+
+=== DNS ===
+clicks.cash.app.cdn.cloudflare.net.
+
+=== HTTP ===
+HTTP/2 404 
+date: Tue, 24 Mar 2026 12:04:35 GMT
+content-type: text/html
+cf-ray: 9e158a078de8ea51-FCO
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=hvn8AF9YhZ9eOhVhZ_9Bd5Rkf42nV59q4C8omR1FiZg-1774353875-1.0.1.1-UJLOHqbwgttUaq1zCI0M.WqImfxY6278T7lyhbHX1PWynSWh7HEJW7qCzo.Rj_afcXCH9V1t0qNpjQkNsil8ZM38QmFvUmK2a8yTXDd1P6o; path=/; expires=Tue, 24-Mar-26 12:34:35 GMT; domain=.clicks.cash.app; HttpOnly; Secure; SameSite=None
+server: cloudflare
+
+
+=== BODY ===
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>

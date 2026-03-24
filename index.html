@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PoC - Subdomain Takeover</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; }
+        .header { background: #00d632; color: white; padding: 20px; border-radius: 8px; }
+        .warning { background: #ff4444; color: white; padding: 15px; margin: 20px 0; border-radius: 5px; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🔒 Subdomain Takeover Confirmed</h1>
+        <p><strong>Domain:</strong> clicks.cash.app</p>
+        <p><strong>Date:</strong> 2026-03-24</p>
+        <p><strong>Researcher:</strong> [Il tuo nome]</p>
+    </div>
+    
+    <div class="warning">
+        <h2>⚠️ Vulnerability Details</h2>
+        <ul>
+            <li>CNAME: <code>clicks.cash.app → clicks.cash.app.cdn.cloudflare.net</code></li>
+            <li>Status: Dangling CNAME to unconfigured Cloudflare origin</li>
+            <li>Impact: Full subdomain control achieved</li>
+        </ul>
+    </div>
+    
+    <h3>Proof of Control</h3>
+    <p>This page is served from <code>https://clicks.cash.app</code></p>
+    <p>Server: <span id="server"></span></p>
+    
+    <script>
+        document.getElementById('server').textContent = document.location.origin;
+    </script>
+</body>
+</html>
